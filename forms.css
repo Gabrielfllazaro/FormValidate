@@ -1,0 +1,163 @@
+
+/* ==========================
+   CONFIGURAÇÕES GERAIS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #10131b, #202633);
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ==========================
+   CONTAINER PRINCIPAL
+========================== */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 450px;
+    max-height: 1000px;
+}
+
+.card {
+    background: #292f3d;
+    border: 1px solid #3d4657;
+    border-radius: 16px;
+    padding: 40px 35px; 
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+
+    animation: aparecer 0.5s ease;
+}
+
+/* ==========================
+   TÍTULOS
+========================== */
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    text-align: center;
+    color: #aeb7c6;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ==========================
+   FORMULÁRIO
+========================== */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #e5e7eb;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #4a5568;
+
+    background: #1c2330;
+    color: white;
+
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 0 3px rgba(230,57,70,0.15);
+}
+
+/* ==========================
+   BOTÃO
+========================== */
+
+button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #e63946;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c92535;
+    transform: translateY(-2px);
+}
+
+/* ==========================
+   ANIMAÇÃO
+========================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

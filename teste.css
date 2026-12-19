@@ -1,0 +1,180 @@
+
+/* ==========================
+   CONFIGURAÇÕES GERAIS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #10131b, #202633);
+    color: #ffffff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.card {
+    background: #292f3d;
+    border: 1px solid #3d4657;
+
+    border-radius: 16px;
+    padding: 35px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+
+    animation: aparecer 0.5s ease;
+}
+
+/* ==========================
+   TÍTULOS
+========================== */
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.descricao {
+    text-align: center;
+    color: #aeb7c6;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* ==========================
+   TABELA
+========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #454e60;
+}
+
+th {
+    background: #202633;
+    color: #e63946;
+    font-size: 14px;
+}
+
+td {
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+tr:hover {
+    background: #343d4d;
+}
+
+/* ==========================
+   MENSAGEM
+========================== */
+
+.mensagem {
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.sucesso {
+    background: rgba(46,204,113,0.12);
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+}
+
+.erro {
+    background: rgba(230,57,70,0.12);
+    color: #ff6672;
+    border: 1px solid #e63946;
+}
+
+/* ==========================
+   BOTÃO VOLTAR
+========================== */
+
+.voltar {
+    display: block;
+    width: 100%;
+
+    padding: 13px;
+    text-align: center;
+
+    background: #e63946;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    background: #c92535;
+    transform: translateY(-2px);
+}
+
+/* ==========================
+   ANIMAÇÃO
+========================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================
+   RESPONSIVIDADE
+========================== */
+
+@media (max-width: 480px) {
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    th, td {
+        padding: 11px 8px;
+        font-size: 12px;
+    }
+}
