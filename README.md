@@ -38,7 +38,7 @@ Após o envio, o sistema apresenta uma mensagem indicando se os dados foram vali
 ## 📂 Estrutura do projeto
 
 ```text
-formulario-php/
+FormValidate-main/
 │
 ├── forms.php
 ├── forms.css
@@ -64,7 +64,7 @@ Uma opção é utilizar o [XAMPP](https://www.apachefriends.org/).
 Copie a pasta do projeto para:
 
 ```text
-C:\xampp\htdocs\formulario-php
+C:\xampp\htdocs\FormValidate-main
 ```
 
 **3. Inicie o servidor**
@@ -74,7 +74,7 @@ Abra o painel do XAMPP e inicie o Apache.
 **4. Acesse no navegador**
 
 ```text
-http://localhost/formulario-php/forms.php
+http://localhost/FormValidate-main/forms.php
 ```
 
 ## 📚 Conceitos praticados
